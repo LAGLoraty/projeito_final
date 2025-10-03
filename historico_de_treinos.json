@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1759450922294,
+    "data": "2025-10-03",
+    "tipo": "   try {",
+    "exercicios": [
+      {
+        "nome": "suino",
+        "series": null,
+        "repeticoes": "PorSemana: 0 }; }",
+        "peso": null,
+        "concluido": true
+      }
+    ],
+    "duracao": 0,
+    "concluido": true,
+    "observacoes": ""
+  },
+  {
+    "id": 1759450922068,
+    "data": "2025-10-03",
+    "tipo": "istoricoDeTreinos = [];",
+    "exercicios": [
+      {
+        "nome": "suino",
+        "series": null,
+        "repeticoes": "",
+        "peso": null,
+        "concluido": true
+      }
+    ],
+    "duracao": 0,
+    "concluido": true,
+    "observacoes": "      const dadosExercicios = await fs.readFile(\"exercicios_cadastrados.json\", \"utf-8\");"
+  }
+]

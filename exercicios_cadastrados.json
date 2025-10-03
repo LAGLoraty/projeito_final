@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1759450875755,
+    "nome": "suino",
+    "grupoMuscular": "peito",
+    "tipo": "força"
+  },
+  {
+    "id": 1759450915396,
+    "nome": "rosca",
+    "grupoMuscular": "biceps",
+    "tipo": "força"
+  },
+  {
+    "id": 1759450921869,
+    "nome": "esteira",
+    "grupoMuscular": "// Importa os módulos necessários",
+    "tipo": "input, checkbox, confirm } = require('@inquirer/prompts');"
+  },
+  {
+    "id": 1759450922381,
+    "nome": "Cadastro de Novo Exercício na Biblioteca ---\");",
+    "grupoMuscular": "  const nome = await input({ message: \"Nome do exercício:\" });",
+    "tipo": "({ message: \"Grupo muscular principal:\" });"
+  }
+]
